@@ -7,9 +7,9 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/internal/apijson"
-	"github.com/openai/openai-go/v3/internal/requestconfig"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/internal/apijson"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
 )
 
 func TestJSONRoute(t *testing.T) {

@@ -2,7 +2,7 @@ package apijson
 
 import (
 	"errors"
-	"github.com/openai/openai-go/v3/packages/param"
+	"github.com/charmbracelet/openai-go/packages/param"
 	"reflect"
 
 	"github.com/tidwall/gjson"

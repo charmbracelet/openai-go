@@ -10,11 +10,11 @@ import (
 	"net/url"
 	"slices"
 
-	"github.com/openai/openai-go/v3/internal/apiquery"
-	"github.com/openai/openai-go/v3/internal/requestconfig"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/packages/pagination"
-	"github.com/openai/openai-go/v3/packages/param"
+	"github.com/charmbracelet/openai-go/internal/apiquery"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/packages/pagination"
+	"github.com/charmbracelet/openai-go/packages/param"
 )
 
 // Given a list of messages comprising a conversation, the model will return a

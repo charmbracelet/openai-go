@@ -1,7 +1,7 @@
 package apiform
 
 import (
-	"github.com/openai/openai-go/v3/packages/param"
+	"github.com/charmbracelet/openai-go/packages/param"
 	"mime/multipart"
 	"reflect"
 )

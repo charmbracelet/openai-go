@@ -1,7 +1,7 @@
 package sentinel
 
 import (
-	"github.com/openai/openai-go/v3/internal/encoding/json/shims"
+	"github.com/charmbracelet/openai-go/internal/encoding/json/shims"
 	"reflect"
 	"sync"
 )

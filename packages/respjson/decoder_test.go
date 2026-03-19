@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/openai/openai-go/v3/internal/apijson"
-	rj "github.com/openai/openai-go/v3/packages/respjson"
+	"github.com/charmbracelet/openai-go/internal/apijson"
+	rj "github.com/charmbracelet/openai-go/packages/respjson"
 )
 
 type UnionOfStringIntOrObject struct {

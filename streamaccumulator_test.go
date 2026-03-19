@@ -9,10 +9,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/internal/testutil"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/shared"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/internal/testutil"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/shared"
 )
 
 // Mock function to simulate weather data retrieval

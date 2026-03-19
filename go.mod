@@ -1,4 +1,4 @@
-module github.com/openai/openai-go/v3
+module github.com/charmbracelet/openai-go
 
 go 1.22
 

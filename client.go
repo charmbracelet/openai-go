@@ -8,12 +8,12 @@ import (
 	"os"
 	"slices"
 
-	"github.com/openai/openai-go/v3/conversations"
-	"github.com/openai/openai-go/v3/internal/requestconfig"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/realtime"
-	"github.com/openai/openai-go/v3/responses"
-	"github.com/openai/openai-go/v3/webhooks"
+	"github.com/charmbracelet/openai-go/conversations"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/realtime"
+	"github.com/charmbracelet/openai-go/responses"
+	"github.com/charmbracelet/openai-go/webhooks"
 )
 
 // Client creates a struct with services and top level methods that help with

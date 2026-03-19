@@ -8,11 +8,11 @@ import (
 	"os"
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/conversations"
-	"github.com/openai/openai-go/v3/internal/testutil"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/responses"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/conversations"
+	"github.com/charmbracelet/openai-go/internal/testutil"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/responses"
 )
 
 func TestItemNewWithOptionalParams(t *testing.T) {
