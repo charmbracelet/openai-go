@@ -1,8 +1,8 @@
 package sentinel_test
 
 import (
-	"github.com/openai/openai-go/v3/internal/encoding/json/sentinel"
-	"github.com/openai/openai-go/v3/packages/param"
+	"github.com/charmbracelet/openai-go/internal/encoding/json/sentinel"
+	"github.com/charmbracelet/openai-go/packages/param"
 	"reflect"
 	"slices"
 	"testing"

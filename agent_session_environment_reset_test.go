@@ -7,8 +7,8 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	openai "github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
+	openai "github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 func TestAgentSessionEnvironmentResetEvent(t *testing.T) {

@@ -3,7 +3,7 @@ package openai
 import (
 	"context"
 
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 func newVectorStoreFileAndPoll(r *VectorStoreFileService, ctx context.Context, vectorStoreId string, body VectorStoreFileNewParams, pollIntervalMs int, opts ...option.RequestOption) (res *VectorStoreFile, err error) {

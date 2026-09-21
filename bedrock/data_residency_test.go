@@ -7,8 +7,8 @@ import (
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/aws"
-	"github.com/openai/openai-go/v3/internal/requestconfig"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 func TestDataResidencyRejectedBeforeCredentialDiscovery(t *testing.T) {

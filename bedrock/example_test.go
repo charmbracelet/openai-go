@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/openai/openai-go/v3/bedrock"
+	"github.com/charmbracelet/openai-go/bedrock"
 )
 
 var exampleAWSEnvironment = []string{

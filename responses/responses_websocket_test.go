@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/openai/openai-go/v3/packages/respjson"
+	"github.com/charmbracelet/openai-go/packages/respjson"
 )
 
 func TestFinalWebsocketResponseTerminalShapes(t *testing.T) {

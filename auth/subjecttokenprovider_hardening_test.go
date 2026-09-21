@@ -11,7 +11,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/openai/openai-go/v3/auth"
+	"github.com/charmbracelet/openai-go/auth"
 )
 
 func TestCloudSubjectTokenProvidersBoundAndRedactMetadataResponses(t *testing.T) {

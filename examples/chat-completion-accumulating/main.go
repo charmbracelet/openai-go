@@ -3,7 +3,7 @@ package main
 import (
 	"context"
 
-	"github.com/openai/openai-go/v3"
+	"github.com/charmbracelet/openai-go"
 )
 
 func main() {

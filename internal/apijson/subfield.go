@@ -1,7 +1,7 @@
 package apijson
 
 import (
-	"github.com/openai/openai-go/v3/packages/respjson"
+	"github.com/charmbracelet/openai-go/packages/respjson"
 	"reflect"
 )
 

@@ -18,10 +18,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openai/openai-go/v3/internal"
-	"github.com/openai/openai-go/v3/internal/apierror"
-	"github.com/openai/openai-go/v3/internal/apiform"
-	"github.com/openai/openai-go/v3/internal/apiquery"
+	"github.com/charmbracelet/openai-go/internal"
+	"github.com/charmbracelet/openai-go/internal/apierror"
+	"github.com/charmbracelet/openai-go/internal/apiform"
+	"github.com/charmbracelet/openai-go/internal/apiquery"
 	"github.com/tidwall/gjson"
 )
 

@@ -5,7 +5,7 @@ import (
 	"encoding/json"
 	"errors"
 
-	"github.com/openai/openai-go/v3/packages/param"
+	"github.com/charmbracelet/openai-go/packages/param"
 )
 
 func agentToolArguments(value any) (map[string]any, error) {

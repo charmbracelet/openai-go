@@ -27,7 +27,7 @@ import (
 	"testing/iotest"
 	"time"
 
-	"github.com/openai/openai-go/v3/shared"
+	"github.com/charmbracelet/openai-go/shared"
 )
 
 const x509ExchangeSyntheticToken = "synthetic-workload.token_123+/="

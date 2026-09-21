@@ -8,9 +8,9 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/conversations"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/conversations"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 func TestPaginationRejectsNonReplayableStreamingBodies(t *testing.T) {

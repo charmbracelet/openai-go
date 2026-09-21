@@ -8,12 +8,12 @@ import (
 	"os"
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/internal/testutil"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/realtime"
-	"github.com/openai/openai-go/v3/responses"
-	"github.com/openai/openai-go/v3/shared/constant"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/internal/testutil"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/realtime"
+	"github.com/charmbracelet/openai-go/responses"
+	"github.com/charmbracelet/openai-go/shared/constant"
 )
 
 func TestClientSecretNewWithOptionalParams(t *testing.T) {

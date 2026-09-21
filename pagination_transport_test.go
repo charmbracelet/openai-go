@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 type paginationHTTPDoerFunc func(*http.Request) (*http.Response, error)

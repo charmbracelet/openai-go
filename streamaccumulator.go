@@ -4,7 +4,7 @@ import (
 	"unsafe"
 	"weak"
 
-	"github.com/openai/openai-go/v3/shared/constant"
+	"github.com/charmbracelet/openai-go/shared/constant"
 )
 
 const (

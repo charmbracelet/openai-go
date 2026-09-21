@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	openai "github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
+	openai "github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 func ExampleBetaAgentSessionService_Stream() {

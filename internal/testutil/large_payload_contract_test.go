@@ -8,9 +8,9 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/responses"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/responses"
 )
 
 // High memory use is intentional: these historically supported payloads must

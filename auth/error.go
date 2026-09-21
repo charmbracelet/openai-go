@@ -3,7 +3,7 @@ package auth
 import (
 	"fmt"
 
-	"github.com/openai/openai-go/v3/shared"
+	"github.com/charmbracelet/openai-go/shared"
 )
 
 // SubjectTokenProviderError is raised when failing to get the subject token from the cloud environment.

@@ -13,9 +13,9 @@ import (
 	"github.com/Azure/azure-sdk-for-go/sdk/azcore"
 	"github.com/Azure/azure-sdk-for-go/sdk/azcore/fake"
 	"github.com/Azure/azure-sdk-for-go/sdk/azcore/policy"
-	"github.com/openai/openai-go/v3"
-	openaiauth "github.com/openai/openai-go/v3/auth"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go"
+	openaiauth "github.com/charmbracelet/openai-go/auth"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 func TestEndpointRequiresExplicitAzureAuthentication(t *testing.T) {

@@ -3,7 +3,7 @@ package auth_test
 import (
 	"testing"
 
-	"github.com/openai/openai-go/v3/auth"
+	"github.com/charmbracelet/openai-go/auth"
 )
 
 func TestOAuthErrorFormattingPreservesEmptyDescriptionCompatibility(t *testing.T) {

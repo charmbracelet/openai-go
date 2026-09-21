@@ -15,9 +15,9 @@ import (
 	"time"
 
 	wire "github.com/coder/websocket"
-	"github.com/openai/openai-go/v3/internal/requestconfig"
-	"github.com/openai/openai-go/v3/option"
-	transport "github.com/openai/openai-go/v3/packages/websocket"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
+	"github.com/charmbracelet/openai-go/option"
+	transport "github.com/charmbracelet/openai-go/packages/websocket"
 )
 
 func TestWebSocketQueryOperationsIncludeBaseQuery(t *testing.T) {

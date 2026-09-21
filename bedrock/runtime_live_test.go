@@ -8,9 +8,9 @@ import (
 	"testing"
 
 	"github.com/aws/aws-sdk-go-v2/aws"
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/responses"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/responses"
 )
 
 // TestRuntimeLive makes AWS requests only when BEDROCK_LIVE_TEST=1 is set.

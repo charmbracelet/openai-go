@@ -3,13 +3,13 @@ package consumer_test
 import (
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/conversations"
-	"github.com/openai/openai-go/v3/live"
-	"github.com/openai/openai-go/v3/realtime"
-	"github.com/openai/openai-go/v3/responses"
-	"github.com/openai/openai-go/v3/shared"
-	"github.com/openai/openai-go/v3/webhooks"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/conversations"
+	"github.com/charmbracelet/openai-go/live"
+	"github.com/charmbracelet/openai-go/realtime"
+	"github.com/charmbracelet/openai-go/responses"
+	"github.com/charmbracelet/openai-go/shared"
+	"github.com/charmbracelet/openai-go/webhooks"
 )
 
 // Existing consumer code must retain access through every exported alias package.

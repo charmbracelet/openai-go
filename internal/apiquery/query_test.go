@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openai/openai-go/v3/packages/param"
+	"github.com/charmbracelet/openai-go/packages/param"
 )
 
 func P[T any](v T) *T { return &v }

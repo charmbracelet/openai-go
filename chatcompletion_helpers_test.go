@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"testing"
 
-	openai "github.com/openai/openai-go/v3"
+	openai "github.com/charmbracelet/openai-go"
 )
 
 func checkChatCompletionMessageConversion(t *testing.T, message openai.ChatCompletionMessage, want openai.ChatCompletionAssistantMessageParam, wantJSON string) {

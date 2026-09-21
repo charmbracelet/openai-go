@@ -3,9 +3,9 @@
 package webhooks
 
 import (
-	"github.com/openai/openai-go/v3/internal/apierror"
-	"github.com/openai/openai-go/v3/packages/param"
-	"github.com/openai/openai-go/v3/shared"
+	"github.com/charmbracelet/openai-go/internal/apierror"
+	"github.com/charmbracelet/openai-go/packages/param"
+	"github.com/charmbracelet/openai-go/shared"
 )
 
 // aliased to make [param.APIObject] private when embedding

@@ -6,10 +6,10 @@ import (
 	"strings"
 	"testing"
 
-	openai "github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/conversations"
-	"github.com/openai/openai-go/v3/packages/respjson"
-	"github.com/openai/openai-go/v3/responses"
+	openai "github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/conversations"
+	"github.com/charmbracelet/openai-go/packages/respjson"
+	"github.com/charmbracelet/openai-go/responses"
 )
 
 // Keep malformed actions in field metadata without treating them as decoded

@@ -5,8 +5,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/packages/param"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/packages/param"
 )
 
 func TestBetaAgentSessionUpdateSerialization(t *testing.T) {

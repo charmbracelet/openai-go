@@ -9,15 +9,15 @@ import (
 	"net/url"
 	"slices"
 
-	"github.com/openai/openai-go/v3/internal/apijson"
-	"github.com/openai/openai-go/v3/internal/apiquery"
-	shimjson "github.com/openai/openai-go/v3/internal/encoding/json"
-	"github.com/openai/openai-go/v3/internal/requestconfig"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/packages/pagination"
-	"github.com/openai/openai-go/v3/packages/param"
-	"github.com/openai/openai-go/v3/packages/respjson"
-	"github.com/openai/openai-go/v3/shared/constant"
+	"github.com/charmbracelet/openai-go/internal/apijson"
+	"github.com/charmbracelet/openai-go/internal/apiquery"
+	shimjson "github.com/charmbracelet/openai-go/internal/encoding/json"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/packages/pagination"
+	"github.com/charmbracelet/openai-go/packages/param"
+	"github.com/charmbracelet/openai-go/packages/respjson"
+	"github.com/charmbracelet/openai-go/shared/constant"
 )
 
 // BetaAgentEnvironmentFileService contains methods and other services that help

@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	openai "github.com/openai/openai-go/v3"
+	openai "github.com/charmbracelet/openai-go"
 )
 
 func TestBetaResponseStreamEventShellCallOutputContentDelta(t *testing.T) {

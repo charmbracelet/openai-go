@@ -7,7 +7,7 @@ import (
 	"time"
 
 	"github.com/ebitengine/oto/v3"
-	"github.com/openai/openai-go/v3"
+	"github.com/charmbracelet/openai-go"
 )
 
 func main() {

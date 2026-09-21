@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/webhooks"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/webhooks"
 )
 
 const webhookHelperSecret = "synthetic-webhook-helper-secret"

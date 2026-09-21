@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openai/openai-go/v3/auth"
+	"github.com/charmbracelet/openai-go/auth"
 )
 
 var _ = map[auth.X509Transport]struct{}{}

@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openai/openai-go/v3/internal/requestconfig"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
 )
 
 const (

@@ -13,7 +13,7 @@ import (
 	"time"
 
 	wire "github.com/coder/websocket"
-	"github.com/openai/openai-go/v3/internal/websockettransport"
+	"github.com/charmbracelet/openai-go/internal/websockettransport"
 )
 
 var (

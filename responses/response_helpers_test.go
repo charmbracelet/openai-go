@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/openai/openai-go/v3/responses"
+	"github.com/charmbracelet/openai-go/responses"
 )
 
 func TestResponseOutputTextAggregation(t *testing.T) {

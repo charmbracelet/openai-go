@@ -19,7 +19,7 @@ from applications written in Go.
 
 ```go
 import (
-	"github.com/openai/openai-go/v3" // imported as openai
+	"github.com/charmbracelet/openai-go" // imported as openai
 )
 ```
 
@@ -56,9 +56,9 @@ package main
 import (
 	"context"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/responses"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/responses"
 )
 
 func main() {
@@ -506,7 +506,7 @@ package main
 import (
 	"context"
 
-	"github.com/openai/openai-go/v3"
+	"github.com/charmbracelet/openai-go"
 )
 
 func main() {
@@ -897,9 +897,9 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
-	"github.com/openai/openai-go/v3/webhooks"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/option"
+	"github.com/charmbracelet/openai-go/webhooks"
 )
 
 const maxWebhookBodySize = 1 << 20 // 1 MiB
@@ -978,8 +978,8 @@ import (
 	"time"
 
 	"github.com/gin-gonic/gin"
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 const maxWebhookBodySize = 1 << 20 // 1 MiB
@@ -1262,9 +1262,9 @@ For cloud workloads (Kubernetes, Azure, Google Cloud Platform), you can use work
 
 ```go
 import (
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/auth"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/auth"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 client := openai.NewClient(
@@ -1308,9 +1308,9 @@ You can implement your own subject token provider:
 import (
 	"context"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/auth"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/auth"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 type customTokenProvider struct{}
@@ -1361,9 +1361,9 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/auth"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/auth"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 certificate, err := tls.LoadX509KeyPair("workload.crt", "workload.key")
@@ -1488,7 +1488,7 @@ import (
 	"context"
 	"log"
 
-	"github.com/openai/openai-go/v3/bedrock"
+	"github.com/charmbracelet/openai-go/bedrock"
 )
 
 func main() {
@@ -1553,8 +1553,8 @@ package main
 
 import (
 	"github.com/Azure/azure-sdk-for-go/sdk/azidentity"
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/azure"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/azure"
 )
 
 func main() {

@@ -15,7 +15,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openai/openai-go/v3/internal/requestconfig"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
 )
 
 func TestX509WorkloadIdentitySharesConcurrentRefreshes(t *testing.T) {

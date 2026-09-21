@@ -5,9 +5,9 @@ import (
 	"reflect"
 	"testing"
 
-	openai "github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/realtime"
-	"github.com/openai/openai-go/v3/responses"
+	openai "github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/realtime"
+	"github.com/charmbracelet/openai-go/responses"
 )
 
 type unionListItem interface {

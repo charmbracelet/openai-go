@@ -12,7 +12,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	shimjson "github.com/openai/openai-go/v3/internal/encoding/json"
+	shimjson "github.com/charmbracelet/openai-go/internal/encoding/json"
 	"github.com/tidwall/gjson"
 )
 

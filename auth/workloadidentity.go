@@ -11,8 +11,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openai/openai-go/v3/internal/requestconfig"
-	"github.com/openai/openai-go/v3/shared"
+	"github.com/charmbracelet/openai-go/internal/requestconfig"
+	"github.com/charmbracelet/openai-go/shared"
 )
 
 const (

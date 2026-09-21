@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/openai/openai-go/v3/internal/websockettransport"
+	"github.com/charmbracelet/openai-go/internal/websockettransport"
 )
 
 // WebSocketHTTPClient is an optional capability for bespoke HTTPDoers. The

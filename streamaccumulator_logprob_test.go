@@ -5,7 +5,7 @@ import (
 	"testing"
 	"unsafe"
 
-	openai "github.com/openai/openai-go/v3"
+	openai "github.com/charmbracelet/openai-go"
 )
 
 func TestAccumulatorPreservesLargeLogprobsAcrossPublicTruncation(t *testing.T) {

@@ -3,8 +3,8 @@ package main
 import (
 	"context"
 
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/responses"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/responses"
 )
 
 func main() {

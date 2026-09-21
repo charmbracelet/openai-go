@@ -16,7 +16,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openai/openai-go/v3/auth"
+	"github.com/charmbracelet/openai-go/auth"
 )
 
 func TestX509TransportRejectsConnectionExposingTraceBeforeDial(t *testing.T) {

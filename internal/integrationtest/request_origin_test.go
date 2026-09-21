@@ -14,11 +14,11 @@ import (
 
 	"github.com/Azure/azure-sdk-for-go/sdk/azcore"
 	azpolicy "github.com/Azure/azure-sdk-for-go/sdk/azcore/policy"
-	"github.com/openai/openai-go/v3"
-	"github.com/openai/openai-go/v3/auth"
-	"github.com/openai/openai-go/v3/azure"
-	"github.com/openai/openai-go/v3/bedrock"
-	"github.com/openai/openai-go/v3/option"
+	"github.com/charmbracelet/openai-go"
+	"github.com/charmbracelet/openai-go/auth"
+	"github.com/charmbracelet/openai-go/azure"
+	"github.com/charmbracelet/openai-go/bedrock"
+	"github.com/charmbracelet/openai-go/option"
 )
 
 type originTestRoundTripper func(*http.Request) (*http.Response, error)
